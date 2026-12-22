@@ -1,291 +1,105 @@
-<!-- ===================== HEADER ===================== -->
+&#x20;\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:1A1020,50:8E4775,100\:EF93C4&height=190&section=header&text=Aditya%20Wankhede&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:1A1020,50:8E4775,100\:EF93C4\&height=190\&section=header\&text=Aditya%20Wankhede\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" />
+\</p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=ADITYA%20WANKHEDE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=ADITYA%20WANKHEDE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=ADITYA%20WANKHEDE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Aditya Wankhede"/>
-  </picture>
-</p>
+\<h2 align="center">Hey there! 👋 I'm Aditya\</h2>
 
-<h1 align="center">Hey there, I'm Aditya Wankhede 👋</h1>
+\<p align="center">
+&#x20; \<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=EF93C4&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Building+Real+World+Projects;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=1000\&color=EF93C4\&center=true\&vCenter=true\&width=500\&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Building+Real+World+Projects;Always+Learning+Something+New)" />
+&#x20; \</a>
+\</p>
 
-<h3 align="center">
-  Full Stack Developer | MERN Stack Developer | Software Engineer
-</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Building+Real-World+Web+Applications;MERN+Stack+Developer;Turning+Ideas+Into+Reality;Always+Learning+%26+Building" alt="Typing SVG"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Adityawankhede587">
-    <img src="https://img.shields.io/github/followers/Adityawankhede587?style=for-the-badge&color=EF93C4&labelColor=161B22&logo=github&label=Followers"/>
-  </a>
-  <a href="https://github.com/Adityawankhede587?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Adityawankhede587?style=for-the-badge&color=F8BBD0&labelColor=161B22&logo=github&label=Stars"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Adityawankhede587&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS"/>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Adityawankhede587](https://github.com/Adityawankhede587)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-EF93C4?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-EF93C4?style=flat-square\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Adityawankhede587&style=flat-square&color=EF93C4&label=Visitors](https://komarev.com/ghpvc/?username=Adityawankhede587\&style=flat-square\&color=EF93C4\&label=Visitors)"/>
+\</p>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
+### 💫 About Me
 
-<h2 align="center">💗 About Me</h2>
+I'm a final-year Computer Science and Design student passionate about **full-stack development**. I enjoy building practical web applications, solving problems and learning new technologies.
 
-<table>
-<tr>
-<td width="65%" valign="center">
-
-### Hello, I'm Aditya!
-
-🎓 Final-year B.Tech Computer Science and Design student at Maharashtra Institute of Technology, Chhatrapati Sambhajinagar.
-
-💻 Passionate about Full Stack Web Development and building practical software solutions.
-
-🚀 Focused on developing scalable and responsive applications using the MERN stack.
-
-🌱 Currently strengthening my skills in Java, Data Structures & Algorithms and Backend Development.
-
-🧠 Interested in problem-solving, system design and exploring emerging technologies.
-
-🤝 Open to internships, collaborations and software development opportunities.
-
-⚡ I enjoy learning by building real-world projects and solving technical challenges.
-
-**My goal:** To become a skilled software engineer and build technology that solves real problems.
-
-</td>
-
-<td width="35%" align="center" valign="center">
-
-<img src="https://github.com/Adityawankhede587.png" width="220" alt="Aditya Wankhede GitHub Avatar"/>
-
-<br/>
-
-<strong>Aditya Wankhede</strong>
-
-<em>Developer | Learner | Creator</em>
-
-</td>
-</tr>
-</table>
+- 💻 Working with the MERN stack.
+- 🚀 Building real-world projects.
+- 🌱 Improving Java, DSA and backend development.
+- 🎯 Aspiring Software Engineer.
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->
+### ⚡ Tech Stack
 
-<h2 align="center">🛠️ Tech Stack & Technologies</h2>
-
-<p align="center">
-  <strong>Programming Languages</strong>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
-</p>
-
-<p align="center">
-  <strong>Frontend Development</strong>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite" />
-</p>
-
-<p align="center">
-  <strong>Backend Development</strong>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-<p align="center">
-  <strong>Database & Backend Services</strong>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase" />
-</p>
-
-<p align="center">
-  <strong>Tools & Platforms</strong>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,vercel,netlify" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css,react,tailwind,nodejs,express,mongodb,mysql,git,github,postman,vscode&perline=5](https://skillicons.dev/icons?i=java,python,js,html,css,react,tailwind,nodejs,express,mongodb,mysql,git,github,postman,vscode\&perline=5)"/>
+\</p>
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
+### 🚀 Featured Projects
 
-<h2 align="center">🚀 Featured Projects</h2>
+\<table> \<tr> \<td width="50%" valign="top">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<h3>🎓 FosterKids ERP\</h3>
 
-<h3 align="center">🎓 FosterKids ERP</h3>
+Educational management platform built to simplify student and institutional management.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MERN-Stack-EF93C4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Full--Stack-Project-F8BBD0?style=flat-square"/>
-</p>
+**Features**
 
-A full-stack educational management platform designed to simplify institutional operations.
-
-**Key Features:**
-- Student management
-- Attendance tracking
-- Fee management
-- Homework management
-- Student progress tracking
+- Student and attendance management
+- Fee and homework tracking
+- Progress monitoring
 - Role-based authentication
-- CRUD operations
 
-**Technologies:** React.js, Node.js, Express.js, MongoDB.
+**Stack:** React, Node.js, Express, MongoDB
 
-<p align="center">
-  <a href="https://github.com/Adityawankhede587/FosterKids-ERP">
-    <img src="https://img.shields.io/badge/View%20Project-GitHub-FF69B4?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+\<a href="[https://github.com/Adityawankhede587/FosterKids-ERP](https://github.com/Adityawankhede587/FosterKids-ERP)">   \<img src="[https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-</td>
+\</td> \<td width="50%" valign="top">
 
-<td width="50%" valign="top">
+\<h3>🏗️ ReBuildX\</h3>
 
-<h3 align="center">🏗️ ReBuildX</h3>
+A sustainable construction-material reuse platform connecting sellers with potential buyers.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MERN-Stack-EF93C4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Sustainability-Tech-F8BBD0?style=flat-square"/>
-</p>
+**Features**
 
-A construction-material reuse platform connecting people who have surplus building materials with potential buyers.
+- Material listings and categories
+- Cloudinary image uploads
+- WhatsApp communication
+- Location-based listings
 
-**Key Features:**
-- Construction material listings
-- Multiple material categories
-- Cloudinary image management
-- WhatsApp-based communication
-- Location-focused listings
-- Responsive user interface
+**Stack:** MERN, Cloudinary
 
-**Technologies:** React.js, Node.js, Express.js, MongoDB, Cloudinary.
+\<a href="[https://github.com/Adityawankhede587?tab=repositories](https://github.com/Adityawankhede587?tab=repositories)">   \<img src="[https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<p align="center">
-  <a href="https://github.com/Adityawankhede587?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20Repositories-GitHub-FF69B4?style=for-the-badge&logo=github"/>
-  </a>
-</p>
-
-</td>
-</tr>
-</table>
+\</td> \</tr> \</table>
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
+### 📊 GitHub Overview
 
-<h2 align="center">📊 GitHub Statistics</h2>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Adityawankhede587&show_icons=true&hide_border=true&bg_color=16121B&title_color=EF93C4&icon_color=FF69B4&text_color=EADCE7](https://github-readme-stats.vercel.app/api?username=Adityawankhede587\&show_icons=true\&hide_border=true\&bg_color=16121B\&title_color=EF93C4\&icon_color=FF69B4\&text_color=EADCE7)"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Adityawankhede587&layout=compact&hide_border=true&bg_color=16121B&title_color=EF93C4&text_color=EADCE7](https://github-readme-stats.vercel.app/api/top-langs/?username=Adityawankhede587\&layout=compact\&hide_border=true\&bg_color=16121B\&title_color=EF93C4\&text_color=EADCE7)"/> \</p>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Adityawankhede587&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&include_all_commits=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adityawankhede587&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0"/>
-</p>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Adityawankhede587&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0"/>
-</p>
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Adityawankhede587&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=AAAAAA](https://streak-stats.demolab.com?user=Adityawankhede587\&theme=transparent\&hide_border=true\&ring=EF93C4\&fire=FF69B4\&currStreakLabel=EF93C4\&sideLabels=F8BBD0\&dates=AAAAAA)"/> \</p>
 
 ---
 
-<!-- ===================== ACTIVITY GRAPH ===================== -->
+### 🌸 My Contribution Activity
 
-<h2 align="center">📈 Contribution Activity</h2>
+\<p align="center">   \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Adityawankhede587&bg_color=16121B&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Adityawankhede587\&bg_color=16121B\&color=F8BBD0\&line=EF93C4\&point=FF69B4\&area=true\&hide_border=true)"/> \</p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adityawankhede587&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=Aditya's%20Contribution%20Graph"/>
-</p>
+\<p align="center">   \<img width="95%" src="[https://raw.githubusercontent.com/Adityawankhede587/Adityawankhede587/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Adityawankhede587/Adityawankhede587/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/> \</p>
 
 ---
 
-<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+### 🤝 Let's Connect
 
-<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+\<p align="center">   \<a href="[https://github.com/Adityawankhede587](https://github.com/Adityawankhede587)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/aditya-wankhede-a6797328b/](https://www.linkedin.com/in/aditya-wankhede-a6797328b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Adityawankhede587/Adityawankhede587/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-</p>
+\<p align="center">   \<i>"Building today, learning for tomorrow."\</i> \</p>
 
-<!--
-GITHUB ACTION SETUP
-
-Create this file:
-.github/workflows/snake.yml
-
-Add:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
--->
-
----
-
-<!-- ===================== CONNECT ===================== -->
-
-<h2 align="center">🌐 Let's Connect!</h2>
-
-<p align="center">
-  <a href="https://github.com/Adityawankhede587">
-    <img src="https://img.shields.io/badge/GitHub-Follow-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aditya-wankhede-a6797328b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-F8BBD0?style=for-the-badge&logo=linkedin&logoColor=black"/>
-  </a>
-</p>
-
-<p align="center">
-  💼 Open to Full Stack Development Opportunities
-  <br/>
-  🤝 Always Interested in Learning and Collaborating
-</p>
-
----
-
-<!-- ===================== FOOTER ===================== -->
-
-<p align="center">
-  <strong>💗 Thanks for visiting my GitHub profile!</strong>
-  <br/>
-  <em>Keep Learning. Keep Building. Keep Growing.</em>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer"/>
-</p>
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50:8E4775,100:1A1020&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50:8E4775,100:1A1020\&height=110\&section=footer)"/>
+\</p>
