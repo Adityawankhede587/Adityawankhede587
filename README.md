@@ -1,117 +1,231 @@
-<!---->
+<!-- ===================================================== -->
+<!--                  PROFILE BANNER                       -->
+<!-- ===================================================== -->
 
-<h1 align="center">Hi 👋, I'm adityawankhede587</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+  <img width="100%" alt="GitHub Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+</picture>
 
-<p align="center">
-  <strong><em>✏️ A sentence about you and what you do.</em></strong>
-</p>
+<!-- ===================================================== -->
+<!--                    INTRODUCTION                       -->
+<!-- ===================================================== -->
 
-<p align="center">
-  <em>✏️ A sentence about you and what you do.</em>
-  <em>✏️ A sentence about you and what you do.</em>
-</p>
+<div align="center">
 
----
+# Hey there, I'm [YOUR_NAME] 👋
 
-## 🚀 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Open+Source+Contributor;Problem+Solver+%26+Tech+Explorer" alt="Typing SVG" />
 
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
+<br/>
 
----
+<a href="https://github.com/[YOUR_USERNAME]">
+  <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27" />
+</a>
+<a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
+  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=Profile%20Views&color=FF69B4&style=for-the-badge" />
 
-## 🧠 Featured Projects
-
-### 💳 RupeeWave — Banking Backend
-
-<em>✏️ Say this in your own words.</em>
-
-#### Highlights
-
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- PostgreSQL + Supabase migrations
-- <em>✏️ Say this in your own words.</em>
-
-🔗 **Live:** https://rupeewave.vercel.app
-
-📂 **Repository:** https://github.com/adityawankhede587?tab=repositories
+</div>
 
 ---
 
-### 🏍️ PillionPal — Ride-Sharing Backend
+<!-- ===================================================== -->
+<!--                      ABOUT ME                         -->
+<!-- ===================================================== -->
 
-<em>✏️ Say this in your own words.</em>
+## 💗 About Me
 
-#### Highlights
+<table>
+<tr>
+<td width="65%" valign="center">
 
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- PostgreSQL-powered backend
-- Structured API architecture
+### Hi, I'm [YOUR_NAME]!
 
-🔗 **Live:** https://pillionpal-api.onrender.com
+- 🎓 I'm a [YOUR_EDUCATION / DEGREE] student.
+- 💻 Passionate about building modern web applications.
+- 🚀 Currently exploring [YOUR_CURRENT_TECHNOLOGY].
+- 🌱 Learning and improving my skills every day.
+- 🧠 Interested in problem-solving and software development.
+- 🤝 Open to collaborations and exciting opportunities.
+- 🎯 Goal: Become a skilled software developer.
+- ⚡ Fun fact: I love turning ideas into reality through code!
 
-📂 **Repository:** https://github.com/adityawankhede587?tab=repositories
+**"Code. Create. Innovate. Repeat."**
+
+</td>
+
+<td width="35%" align="center" valign="center">
+
+<img src="[YOUR_PROFILE_IMAGE_URL]" width="250" alt="Developer illustration" />
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================================================== -->
+<!--                     TECH STACK                        -->
+<!-- ===================================================== -->
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css&theme=dark" />
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite&theme=dark" />
+
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
+
+### 🗄️ Database & Cloud
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,firebase&theme=dark" />
+
+### 🔧 Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker,vercel,netlify&theme=dark" />
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,c" />
-</p>
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" />
-</p>
-
-### Tools & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode" />
-</p>
-
----
+<!-- ===================================================== -->
+<!--                  GITHUB STATISTICS                    -->
+<!-- ===================================================== -->
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="170" src="https://www.gitskins.com/api/section/stats?username=adityawankhede587&theme=github-dark&mode=dark" />
-  <img height="170" src="https://www.gitskins.com/api/section/stack?username=adityawankhede587&theme=github-dark&mode=dark" />
-</p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" />
+
+</div>
 
 ---
 
+<!-- ===================================================== -->
+<!--                  CONTRIBUTION SNAKE                   -->
+<!-- ===================================================== -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+<!--
+GITHUB ACTION SETUP:
+
+Create:
+.github/workflows/snake.yml
+
+Add the following workflow:
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Deploy Snake
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+-->
+
+---
+
+<!-- ===================================================== -->
+<!--                    CONNECT WITH ME                    -->
+<!-- ===================================================== -->
+
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-handle/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:you@example.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <em>✏️ A sentence about you and what you do.</em>
-</p>
+<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-<p align="center"><sub>adityawankhede587 · <a href="https://www.gitskins.com/readme-generator?template=community-sri-charan-machabhakthuni-eeip">Sri Charan Machabhakthuni</a> template by <a href="https://www.gitskins.com/creators/SreeCharan153">@SreeCharan153</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<a href="https://x.com/[YOUR_X_USERNAME]">
+  <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" />
+</a>
+
+<a href="https://instagram.com/[YOUR_INSTAGRAM_USERNAME]">
+  <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
+  <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" />
+</a>
+
+<a href="https://youtube.com/@[YOUR_YOUTUBE_USERNAME]">
+  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+
+<a href="mailto:[YOUR_EMAIL]">
+  <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=black" />
+</a>
+
+</div>
+
+---
+
+<!-- ===================================================== -->
+<!--                       FOOTER                          -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+### 💖 Thanks for visiting my profile!
+
+**Let's connect, collaborate, and build something amazing together!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn" width="100%" />
+
+</div>
